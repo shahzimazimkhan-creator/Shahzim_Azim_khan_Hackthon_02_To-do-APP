@@ -1,0 +1,61 @@
+/* Simple styling for the Todo app */
+:root {
+  --accent: #4caf50;
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --muted: #9aa4b2;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#f3f6fb,var(--bg));
+  margin: 0;
+  padding: 24px;
+  color: #111827;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.logo { flex: 0 0 48px; }
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.08);
+}
+
+h1 { margin: 0; font-size: 1.25rem; }
+
+.add-form { display: flex; gap: 8px; margin-bottom: 12px; }
+.add-form input[type="text"]{
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  font-size: 0.95rem;
+}
+
+button { cursor: pointer; padding: 8px 12px; border-radius: 8px; border: none; background: #e6e9ef; }
+button.primary { background: var(--accent); color: #fff; }
+button.danger { background: #ff6b6b; color: white; }
+
+.actions { display:flex; gap:8px; margin-bottom:12px; }
+.todo-list { list-style: none; padding: 0; margin: 0; }
+.todo-item { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #f1f3f6; }
+.todo-item.done .task-text { text-decoration: line-through; color: var(--muted); }
+.item-actions .small { margin-left: 8px; color: var(--accent); text-decoration: none; font-size: 0.9rem; }
+.item-actions .small[href*="delete"]{ color: #ff6b6b; }
+.task-text { display: inline-block; max-width: 70%; word-break: break-word; }
+
+@media (max-width:600px){
+  .container{ padding:12px; }
+  .add-form input[type="text"]{ font-size:0.9rem; }
+}

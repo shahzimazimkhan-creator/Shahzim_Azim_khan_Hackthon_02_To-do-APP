@@ -1,0 +1,7 @@
+# Project requirements (root)
+
+# Phase 1/2 dependencies
+Flask==3.1.2
+
+# Phase 3 dependencies
+streamlit==1.54.0
